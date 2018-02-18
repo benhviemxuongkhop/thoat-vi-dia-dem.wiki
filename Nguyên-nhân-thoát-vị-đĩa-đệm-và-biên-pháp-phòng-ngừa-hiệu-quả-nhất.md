@@ -1,7 +1,7 @@
 Việc tìm hiểu nguyên nhân thoát vị đĩa đệm sẽ giúp mọi người sớm phòng ngừa và điều trị bệnh hiệu quả hơn. Chính vì vậy để biết đâu là “thủ phạm” gây thoát vị mọi người đừng bỏ lỡ những thông tin trong bài viết dưới đây.
-Thoái vị đĩa đệm nguyên nhân và cách điều trị, phòng tránh thường được mọi người quan tâm, bơi chúng có mỗi liên hệ chặt chẽ đến nhau. Khi tìm được nguyên nhân gây bệnh không chỉ giúp việc điều trị đúng, mang lại hiệu quả cao mà còn là cơ sở để mọi người dựa vào đó phòng tránh bệnh.
+Thoái vị đĩa đệm nguyên nhân và cách điều trị, phòng tránh thường được mọi người quan tâm, bơi chúng có mỗi liên hệ chặt chẽ đến nhau. Khi tìm được nguyên nhân gây bệnh không chỉ giúp việc sử dụng [thuốc điều trị thoát vị đĩa đệm](https://benhviemxuongkhop.com/thuoc-chua-thoat-vi-dia-dem-n3286.html) đúng, mang lại hiệu quả cao mà còn là cơ sở để mọi người dựa vào đó phòng tránh bệnh.
 ## 1. Những nguyên nhân thoát vị đĩa đệm mọi người nên biết
-Rất nhiều yếu tố, nguyên nhân gây [thoát vị đĩa đệm](https://benhviemxuongkhop.com/thoat-vi-dia-dem-n3032.html) đã được các chuyên gia xương khớp chỉ ra trong đó có các nguyên nhân chính là:
+Rất nhiều yếu tố, nguyên nhân gây thoát vị đĩa đệm đã được các chuyên gia xương khớp chỉ ra trong đó có các nguyên nhân chính là:
 Tuổi tác
 Đây là nguyên nhân gây ra bệnh thoát vị đĩa đệm phổ biến nhất. Bởi phần lớn người được chẩn đoán bị thoát vị đĩa đệm đều là người cao tuổi. Lúc này, các đốt sống bị lão hoá, đĩa đệm không còn khả năng đàn hồi tốt như trước, chỉ một vài tác động nhỏ cũng có thể khiến đứt, rách và nhân nhầy đĩa đệm tràn ra.
 Làm việc quá sức
