@@ -3,7 +3,7 @@ Thoái vị đĩa đệm nguyên nhân và cách điều trị, phòng tránh th
 ## 1. Những nguyên nhân thoát vị đĩa đệm mọi người nên biết
 Rất nhiều yếu tố, nguyên nhân gây thoát vị đĩa đệm đã được các chuyên gia xương khớp chỉ ra trong đó có các nguyên nhân chính là:
 Tuổi tác
-Đây là nguyên nhân gây ra bệnh thoát vị đĩa đệm phổ biến nhất. Bởi phần lớn người được chẩn đoán bị thoát vị đĩa đệm đều là người cao tuổi. Lúc này, các đốt sống bị lão hoá, đĩa đệm không còn khả năng đàn hồi tốt như trước, chỉ một vài tác động nhỏ cũng có thể khiến đứt, rách và nhân nhầy đĩa đệm tràn ra.
+Đây là nguyên nhân gây ra bệnh [thoát vị đĩa đệm](https://khambenh.org/thoat-vi-dia-dem/) phổ biến nhất. Bởi phần lớn người được chẩn đoán bị thoát vị đĩa đệm đều là người cao tuổi. Lúc này, các đốt sống bị lão hoá, đĩa đệm không còn khả năng đàn hồi tốt như trước, chỉ một vài tác động nhỏ cũng có thể khiến đứt, rách và nhân nhầy đĩa đệm tràn ra.
 Làm việc quá sức
 Một nguyên nhân thoát vị đĩa đệm nữa được chỉ ra là do làm việc quá sức. Vùng cột sống vốn đã phải chịu áp lực lớn khi con người thực hiện các hoạt động đi đứng, ngồi hay sinh hoạt bình thường. Do đó, nếu làm việc quá sức có thể khiến địa đệm cột sống bị tổn thương gây nứt vỡ từ đó chèn ép nhân nhầy ra ngoài.
 Chấn thương
@@ -19,5 +19,5 @@ Tăng cường bổ sung dưỡng chất cần thiết để các khớp xương
 Tập luyện thể dục thể thao thường xuyên, mọi người hãy tạo thói quen vận động, tập luyện thể dục thể thao vào mỗi buổi sáng, chiều tối hay khi có thời gian rảnh để các khớp xương được hoạt động ổn định. Việc ngồi ì một chỗ, tập luyện những môn thể thao quá sức chịu đựng của cơ thẻ chỉ làm tăng nguy cơ mắc các bệnh về xương khớp, thoát vị đĩa đệm.
 Thăm khám sức khoẻ định kỳ, đây là việc làm vô cùng quan trọng nhưng phần lớn mọi nười đều không quan tâm và bỏ qua. Theo các chuyên gia khuyến cáo, mỗi năm người trên 18 tuổi nên đi khám sức khoẻ tổng quát ít nhất một lần để sớm phát hiện ra những bất thường. Vì vậy nếu muốn phòng ngừa thoát vị đĩa đệm thì mọi người đừng bỏ qua việc làm quan trọng này.
 Trên đây là những nguyên nhân thoát vị đĩa đệm và cách phòng tránh bệnh. Hy vọng mọi người sẽ tham khảo và sớm đề ra phương hướng tốt nhất cho mình để bảo vệc sức khoẻ tránh mắc phải căn bệnh mãn tính khó điều trị này. 
-Xem thêm các phương pháp điều trị thoát vị đĩa đệm: [https://www.scoop.it/t/dieu-tri-thoat-vi-dia-dem-by-thoatvidiadem](https://www.scoop.it/t/dieu-tri-thoat-vi-dia-dem-by-thoatvidiadem)
+Xem thêm các phương pháp điều trị thoát vị đĩa đệm
 
